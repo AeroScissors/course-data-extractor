@@ -1,0 +1,30 @@
+[
+  {
+    "url": "https://www.birmingham.ac.uk/dubai/about",
+    "retrieved_at": "2026-08-17T17:50:52.461169Z",
+    "status_code": 200,
+    "content_type": "text/html; charset=utf-8",
+    "success": true
+  },
+  {
+    "url": "https://www.birmingham.ac.uk/dubai/study/postgraduate/subjects/engineering-courses/advanced-engineering-management-msc",
+    "retrieved_at": "2026-08-17T17:50:55.790915Z",
+    "status_code": 200,
+    "content_type": "text/html; charset=utf-8",
+    "success": true
+  },
+  {
+    "url": "https://www.birmingham.ac.uk/dubai/study/postgraduate/subjects/engineering-courses/construction-management-msc",
+    "retrieved_at": "2026-08-17T17:50:58.778562Z",
+    "status_code": 200,
+    "content_type": "text/html; charset=utf-8",
+    "success": true
+  },
+  {
+    "url": "https://www.birmingham.ac.uk/dubai/study/postgraduate/subjects/engineering-courses/renewable-energy-engineering-msc",
+    "retrieved_at": "2026-08-17T17:51:02.372141Z",
+    "status_code": 200,
+    "content_type": "text/html; charset=utf-8",
+    "success": true
+  }
+]
